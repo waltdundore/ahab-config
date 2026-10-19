@@ -67,3 +67,4 @@ rot-scan ratchet baseline carries 173 v1-dead-path and 1 v1-dead-role findings b
 yamllint 619 line-length warnings are advisory in gate+CI make the step strict once the line-length debt is cleared project:hygiene repo:dundore-homelab owner:builder-agent src:pm-20261019
 dundore-dnscontrol zone fix commit 008744a cannot be pushed no deploy key on d701 needs operator to add key ssh-ed22519 yoga per repo project:release repo:dundore-dnscontrol needs:operator_decision src:pm-20261019
 Uptime Kuma monitors still unconfigured make deploy-kuma fails last task Incorrect username or password /nas/secrets/uptime-kuma/password diverges d701 63B vs hub 21B project:kuma repo:dundore-homelab needs:operator_decision src:card-20261018
+Gitea SSO returns HTTP 500 at https://gitea.dundore.net/user/oauth2/Authentik app itself is healthy on arm1 via dev edge owner:builder-agent repo:dundore-homelab project:gitea symptom:oauth2_initiate_500 src:operator-20261019
